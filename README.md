@@ -6,14 +6,14 @@ Zeref runs containers and routes HTTP and HTTPS traffic on Linux. Each package i
 
 **Usa o Orbit?** Em um servidor novo, [escolha o Zeref no instalador](https://orbit.getcortexlabs.com/pt-BR/guide/install#native-install). O Orbit baixa o pacote correto. Para instalar o Zeref separadamente, confira a arquitetura com `uname -m` e valide o arquivo antes de extrair.
 
-## Linux 1.1.0
+## Linux 1.2.0
 
 | Processor | `uname -m` | Download |
 |---|---|---|
-| Intel / AMD 64-bit | `x86_64` | [Linux AMD64](https://github.com/getcortexlabs/zeref-releases/releases/download/v1.1.0/zeref-1.1.0-x86_64-unknown-linux-gnu.tar.gz) |
-| ARM 64-bit | `aarch64` | [Linux ARM64](https://github.com/getcortexlabs/zeref-releases/releases/download/v1.1.0/zeref-1.1.0-aarch64-unknown-linux-gnu.tar.gz) |
+| Intel / AMD 64-bit | `x86_64` | [Linux AMD64](https://github.com/getcortexlabs/zeref-releases/releases/download/v1.2.0/zeref-1.2.0-x86_64-unknown-linux-gnu.tar.gz) |
+| ARM 64-bit | `aarch64` | [Linux ARM64](https://github.com/getcortexlabs/zeref-releases/releases/download/v1.2.0/zeref-1.2.0-aarch64-unknown-linux-gnu.tar.gz) |
 
-[Release notes](https://github.com/getcortexlabs/zeref-releases/releases/tag/v1.1.0) · [SHA-256 checksums](https://github.com/getcortexlabs/zeref-releases/releases/download/v1.1.0/zeref-1.1.0.sha256)
+[Release notes](https://github.com/getcortexlabs/zeref-releases/releases/tag/v1.2.0) · [SHA-256 checksums](https://github.com/getcortexlabs/zeref-releases/releases/download/v1.2.0/zeref-1.2.0.sha256)
 
 ## Download and verify
 
@@ -22,7 +22,7 @@ Run in an empty directory on Linux with glibc 2.35 or later. This checks the sel
 ```sh
 (
   set -eu
-  version=1.1.0
+  version=1.2.0
   base="https://github.com/getcortexlabs/zeref-releases/releases/download/v$version"
   package="zeref-$version-$(uname -m)-unknown-linux-gnu"
   curl -fsSLO "$base/$package.tar.gz"
